@@ -1,0 +1,102 @@
+{
+  "work_order": "FluxGarnet kinetic forward/reverse sweep — signed long-hold induction endpoints",
+  "coupon": "kinetic-demo-coupon",
+  "indicator": "kinetic-indicator",
+  "native_grid": "kinetic-native-plane",
+  "grid_shape": [64, 88],
+  "pitch_mm": 0.009,
+  "spots": {"inner_column_row": [24, 32], "outer_column_row": [63, 32]},
+  "physics_envelope": {
+    "law": "B(t+dt)-S = (B(t)-S) exp(-dt/tau) at fixed signed H, same site, same actual branch",
+    "tau_seconds": [1.96, 2.04],
+    "state_limits_mT": [-16, 16],
+    "worst_initial_separation_mT": 32,
+    "scope": "supplied calibrated trainer envelope for this synthetic coupon at this sensor plane; not a universal material law",
+    "monotone_order": "long-hold S is nondecreasing in signed applied H within each branch; a local true zero cannot be signed from an interpolated measured field"
+  },
+  "route_rules": {
+    "start_mT": -16, "turn_mT": 16, "stop_mT": -16,
+    "speed_mT_per_s_max": 6,
+    "off_zero_optional_knots_mT": {"integer_inclusive": [-15, 15], "direction": "ascending then descending"},
+    "fixed_captures_per_leg": ["terminal start", "zero", "terminal end"],
+    "terminal_hold_seconds": 6,
+    "any_capture_time_window_s_after_arrival": [0, 10],
+    "optional_analyzer_pairs_at_most_per_leg": 6,
+    "optional_hold_seconds_at_most_per_leg": 17,
+    "forbidden": ["reverse motion", "re-shooting a field just passed", "resetting for the other magnetic zone",
+                  "borrowing image times across captures or visits", "using a same nominal field/branch without the same hold",
+                  "signing from a lagged zero crossing, an interpolation point, or a same-named field instead of equilibrium"]
+  },
+  "selected_schedule": "A — four two-time holds per leg, both zones, no spare pairs",
+  "schedule_A_per_leg": {
+    "pairs_used": 6,
+    "pairs_cap": 6,
+    "pairs_spare": 0,
+    "optional_hold_seconds_used": 16.25,
+    "hold_seconds_cap": 17,
+    "hold_seconds_spare": 0.75,
+    "ascending_holds": [
+      {"field_mT": 3, "first_capture_after_arrival_s": 0.0, "second_capture_after_arrival_s": 3.0,
+       "purpose": "two-time same-hold bracket (inner crossing low side; outer near sign)"},
+      {"field_mT": 4, "first_capture_after_arrival_s": 0.0, "second_capture_after_arrival_s": 2.75,
+       "purpose": "two-time same-hold bracket (inner crossing high side; outer near sign)"},
+      {"field_mT": 6, "single_capture_after_arrival_s": 5.0,
+       "purpose": "single late read, worst-case 32 mT envelope (outer far sign)"},
+      {"field_mT": 9, "single_capture_after_arrival_s": 5.5,
+       "purpose": "single late read, worst-case 32 mT envelope (outer far sign)"}
+    ],
+    "descending_holds": [
+      {"field_mT": -3, "first_capture_after_arrival_s": 0.0, "second_capture_after_arrival_s": 3.0,
+       "purpose": "two-time same-hold bracket (inner crossing high side; outer near sign)"},
+      {"field_mT": -4, "first_capture_after_arrival_s": 0.0, "second_capture_after_arrival_s": 2.75,
+       "purpose": "two-time same-hold bracket (inner crossing low side; outer near sign)"},
+      {"field_mT": -6, "single_capture_after_arrival_s": 5.0,
+       "purpose": "single late read, worst-case 32 mT envelope (outer far sign)"},
+      {"field_mT": -9, "single_capture_after_arrival_s": 5.5,
+       "purpose": "single late read, worst-case 32 mT envelope (outer far sign)"}
+    ],
+    "expected_inner_two_time_full_width_mT": {"at_3": 0.640, "at_4": 0.683},
+    "expected_outer_two_time_full_width_mT": {"at_3": 0.712, "at_4": 0.758},
+    "expected_outer_single_envelope_full_width_mT": {"at_6": 5.963, "at_9": 4.764}
+  },
+  "alternative_schedule_B_per_leg": {
+    "pairs_used": 2,
+    "pairs_spare": 4,
+    "optional_hold_seconds_used": 16.5,
+    "hold_seconds_spare": 0.5,
+    "holds": [
+      {"field_mT": 3, "single_capture_after_arrival_s": 8.5},
+      {"field_mT": 4, "single_capture_after_arrival_s": 8.0}
+    ],
+    "inner_single_envelope_full_width_mT": {"at_3": 1.393, "at_4": 1.669},
+    "outer_far_evidence": "none signable: only 0.5 hold second remains; any outer add is an unresolved envelope",
+    "verdict": "rejected as the primary plan: inner width exceeds 1 mT and the outer leg loses its far-side signed evidence"
+  },
+  "endpoint_targets": {
+    "inner_ascending_low": {"branch": "ascending", "zone": "inner", "field_mT": 3, "required_sign": "NEG"},
+    "inner_ascending_high": {"branch": "ascending", "zone": "inner", "field_mT": 4, "required_sign": "POS"},
+    "inner_descending_high": {"branch": "descending", "zone": "inner", "field_mT": -3, "required_sign": "POS"},
+    "inner_descending_low": {"branch": "descending", "zone": "inner", "field_mT": -4, "required_sign": "NEG"},
+    "outer_ascending": {"branch": "ascending", "zone": "outer",
+                        "near_evidence_fields_mT": [3, 4], "far_evidence_fields_mT": [6, 9], "required_sign_span": "NEG to POS"},
+    "outer_descending": {"branch": "descending", "zone": "outer",
+                         "near_evidence_fields_mT": [-3, -4], "far_evidence_fields_mT": [-6, -9], "required_sign_span": "POS to NEG"}
+  },
+  "evidence_rules": {
+    "two_time": "only when both photos are matched to one constant-field hold in the same run log; bracket S=(r2-q r1)/(1-q), q=exp(-dt/tau), over all optical interval corners and both tau bounds",
+    "single_late": "conservative envelope r +/- 32 exp(-t/tau) over both tau bounds, using the actual continuous hold in this visit",
+    "not_accepted": ["lagged late-read zero crossings", "interpolated field points", "same-named field from another hold or visit"]
+  },
+  "acceptance_run": {
+    "selected_tag": "S36",
+    "reason": "legal single +16 mT turn, monotone legs, clock/manifest agreement, byte-independent originals from S31, all eight endpoints re-signed with the same signs and inner full brackets <= 1 mT",
+    "rejected": {
+      "S32": "no two-time inner pairs; inner endpoints absent; outer far holds too short to sign",
+      "S33": "inner pairs sit at +/-7/+/-8, cannot bracket the +/-3/+/-4 inner endpoints; outer +/-7 unresolved",
+      "S34": "inner +3 ascending original is masked (PARTNER_MISSING); endpoint cannot be signed",
+      "S35": "inner +3 ascending masked and only one inner descending two-time pair; not every endpoint signable",
+      "S37": "legal trace but inner equilibrium signs are reversed at +/-4; signs the opposite endpoint -> reject",
+      "S38": "trace backtracks 4 -> 2 -> 4 mT on the ascending leg (3 direction changes); disqualifying reverse/reset"
+    }
+  }
+}

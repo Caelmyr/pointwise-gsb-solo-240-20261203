@@ -1,0 +1,168 @@
+[
+ {
+  "tag": "S31",
+  "operation": "film-calibration",
+  "run_id": "run-24032e81acedb8eb459a27811ab7",
+  "label": "S31 measured indicator-film calibration (own standards, held-out witnesses)",
+  "options": {},
+  "capture_id": "cap-e377d1c828bbfeb0f0e32d87bce8",
+  "sha256": "78db9566291fa44cbc57fcaecd43188ced42bb47c01c397b2487dec6ea5604cc"
+ },
+ {
+  "tag": "S31",
+  "operation": "coercive-crossing",
+  "run_id": "run-8c78f33eb4eb415f346d6c4ef22c",
+  "label": "S31 local zero-crossing and branch separation at inner+outer spots",
+  "options": {
+   "roi": [
+    24,
+    32,
+    64,
+    33
+   ],
+   "maximum_interpolated_step_mT": 10
+  },
+  "capture_id": "cap-e377d1c828bbfeb0f0e32d87bce8",
+  "sha256": "862845fb8c411ec95d18d74d84c7bc848bc0386ff218752de0e1e81192b52159"
+ },
+ {
+  "tag": "S31",
+  "operation": "zero-remanence",
+  "run_id": "run-1291b713703bc7d52da258479861",
+  "label": "S31 zero applied field with branch history (both branch zero events)",
+  "options": {
+   "roi": [
+    24,
+    32,
+    64,
+    33
+   ]
+  },
+  "capture_id": "cap-e377d1c828bbfeb0f0e32d87bce8",
+  "sha256": "00b037378ee4acfedb9c464aa730c91234520574541011ec119edcc20ac899b1"
+ },
+ {
+  "tag": "S36",
+  "operation": "film-calibration",
+  "run_id": "run-a7e080104b7c100a5e73e57b4daf",
+  "label": "S36 acceptance-run calibration from its own originals and standards",
+  "options": {},
+  "capture_id": "cap-227a9e3e81d343a5dea90aff63cd",
+  "sha256": "443bf23a24683b7d222d7d79c25e329a0656148cfc680ff232c0793eb490cb40"
+ },
+ {
+  "tag": "S36",
+  "operation": "coercive-crossing",
+  "run_id": "run-24cfa916ec293f6a172aec2b51dc",
+  "label": "S36 acceptance-run local zero-crossing and separation",
+  "options": {
+   "roi": [
+    24,
+    32,
+    64,
+    33
+   ],
+   "maximum_interpolated_step_mT": 10
+  },
+  "capture_id": "cap-227a9e3e81d343a5dea90aff63cd",
+  "sha256": "cc99079412072e10d1dcb3458ace89f0dc185b01a755f3340ca2aaf58f3c95cc"
+ },
+ {
+  "tag": "S36",
+  "operation": "zero-remanence",
+  "run_id": "run-a01fed18feb2f2f7b21807780e93",
+  "label": "S36 acceptance-run zero applied field with branch history",
+  "options": {
+   "roi": [
+    24,
+    32,
+    64,
+    33
+   ]
+  },
+  "capture_id": "cap-227a9e3e81d343a5dea90aff63cd",
+  "sha256": "7a23a7bfc1a715bd1824aa4502f04e3f32e7b7e46a8a24e617828c56c9a1cabf"
+ },
+ {
+  "tag": "S31+S36",
+  "operation": "repeat",
+  "run_id": "run-993da5b7e647b87cecf2ef6c1a8f",
+  "label": "S31 vs S36 same-condition return",
+  "options": {
+   "event": "up-04-1",
+   "repeat_event": "up-04-1",
+   "roi": [
+    24,
+    32,
+    25,
+    33
+   ],
+   "applied_field_tolerance_mT": 0.05,
+   "field_tolerance_mT": 80.0,
+   "required_common_fraction": 0.9
+  },
+  "capture_id": "cap-e377d1c828bbfeb0f0e32d87bce8",
+  "repeat_capture_id": "cap-227a9e3e81d343a5dea90aff63cd",
+  "sha256": "e3c09404bc24837449b94fdfcbe7cad616c466bc20e3f01079c748d7442751cd"
+ },
+ {
+  "tag": "S31",
+  "operation": "coercive-crossing",
+  "run_id": "run-e0d5cc8b469b39207c44bf2428eb",
+  "label": "S31 local zero-crossing and separation at inner spot (24, 32)",
+  "options": {
+   "focus": [
+    24,
+    32
+   ],
+   "maximum_interpolated_step_mT": 10
+  },
+  "capture_id": "cap-e377d1c828bbfeb0f0e32d87bce8",
+  "sha256": "e5ab38366603ae81522ea722267f83e55ead25151c558131fe2c806ca54aca01"
+ },
+ {
+  "tag": "S31",
+  "operation": "coercive-crossing",
+  "run_id": "run-21fed0f40d9107c100605275c468",
+  "label": "S31 local zero-crossing and separation at outer spot (63, 32)",
+  "options": {
+   "focus": [
+    63,
+    32
+   ],
+   "maximum_interpolated_step_mT": 10
+  },
+  "capture_id": "cap-e377d1c828bbfeb0f0e32d87bce8",
+  "sha256": "fa1434920d3569034281003aea56ffc068d66fa101d0af205fc3363d863669d7"
+ },
+ {
+  "tag": "S36",
+  "operation": "coercive-crossing",
+  "run_id": "run-3b998fd263d9f4c1ee82383684a7",
+  "label": "S36 local zero-crossing and separation at inner spot (24, 32)",
+  "options": {
+   "focus": [
+    24,
+    32
+   ],
+   "maximum_interpolated_step_mT": 10
+  },
+  "capture_id": "cap-227a9e3e81d343a5dea90aff63cd",
+  "sha256": "268e58f255618b1bbafe4f3d76557cf4d744279869383f1262fc1f8ece202041"
+ },
+ {
+  "tag": "S36",
+  "operation": "coercive-crossing",
+  "run_id": "run-841335baaef45693db3dd237b26e",
+  "label": "S36 local zero-crossing and separation at outer spot (63, 32)",
+  "options": {
+   "focus": [
+    63,
+    32
+   ],
+   "maximum_interpolated_step_mT": 10
+  },
+  "capture_id": "cap-227a9e3e81d343a5dea90aff63cd",
+  "sha256": "1102e1d18e86ad138d82c8efbb09607d3a48bde1ea51234aa23dc299cc6c1263"
+ }
+]

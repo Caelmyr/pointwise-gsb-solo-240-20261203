@@ -1,0 +1,702 @@
+{
+ "S31": {
+  "trace_legal": true,
+  "endpoints": {
+   "inner ascending low": {
+    "sign": "NEG",
+    "width": 1.2858459450222197,
+    "lo": -1.3821233031586775,
+    "hi": -0.09627735813645777
+   },
+   "inner ascending high": {
+    "sign": "POS",
+    "width": 1.165630850342924,
+    "lo": 1.6738826699861649,
+    "hi": 2.839513520329089
+   },
+   "inner descending high": {
+    "sign": "POS",
+    "width": 1.2857871809144326,
+    "lo": 0.09987884071817783,
+    "hi": 1.3856660216326104
+   },
+   "inner descending low": {
+    "sign": "NEG",
+    "width": 1.165940795819916,
+    "lo": -2.844171882258667,
+    "hi": -1.6782310864387509
+   },
+   "outer ascending": {
+    "sign": "NEG",
+    "width": 1.1826303211289355,
+    "lo": -8.58414507894922,
+    "hi": -7.4015147578202845,
+    "evidence": [
+     {
+      "kind": "two-time",
+      "field": 3.0,
+      "sign": "NEG"
+     },
+     {
+      "kind": "two-time",
+      "field": 4.0,
+      "sign": "NEG"
+     },
+     {
+      "kind": "single",
+      "field": 6.0,
+      "sign": "NEG"
+     },
+     {
+      "kind": "single",
+      "field": 9.0,
+      "sign": "POS"
+     }
+    ]
+   },
+   "outer descending": {
+    "sign": "POS",
+    "width": 1.1816880253218622,
+    "lo": 7.3907896826113,
+    "hi": 8.572477707933162,
+    "evidence": [
+     {
+      "kind": "two-time",
+      "field": -3.0,
+      "sign": "POS"
+     },
+     {
+      "kind": "two-time",
+      "field": -4.0,
+      "sign": "POS"
+     },
+     {
+      "kind": "single",
+      "field": -6.0,
+      "sign": "POS"
+     },
+     {
+      "kind": "single",
+      "field": -9.0,
+      "sign": "NEG"
+     },
+     {
+      "kind": "single",
+      "field": -16.0,
+      "sign": "NEG"
+     }
+    ]
+   }
+  },
+  "inner_widths_mT": [
+   1.2858459450222197,
+   1.165630850342924,
+   1.2857871809144326,
+   1.165940795819916
+  ],
+  "all_signed": true,
+  "inner_within_1mT": false
+ },
+ "S32": {
+  "trace_legal": true,
+  "endpoints": {
+   "inner ascending low": {
+    "sign": "ABSENT",
+    "width": null
+   },
+   "inner ascending high": {
+    "sign": "ABSENT",
+    "width": null
+   },
+   "inner descending high": {
+    "sign": "ABSENT",
+    "width": null
+   },
+   "inner descending low": {
+    "sign": "ABSENT",
+    "width": null
+   },
+   "outer ascending": {
+    "sign": "NEG",
+    "width": 1.463002682269721,
+    "lo": -11.30393286930778,
+    "hi": -9.840930187038058,
+    "evidence": [
+     {
+      "kind": "single",
+      "field": 3.0,
+      "sign": "NEG"
+     },
+     {
+      "kind": "single",
+      "field": 4.0,
+      "sign": "NEG"
+     }
+    ]
+   },
+   "outer descending": {
+    "sign": "POS",
+    "width": 1.4626594380878366,
+    "lo": 9.819391957816423,
+    "hi": 11.28205139590426,
+    "evidence": [
+     {
+      "kind": "single",
+      "field": -3.0,
+      "sign": "POS"
+     },
+     {
+      "kind": "single",
+      "field": -4.0,
+      "sign": "POS"
+     },
+     {
+      "kind": "single",
+      "field": -16.0,
+      "sign": "NEG"
+     }
+    ]
+   }
+  },
+  "inner_widths_mT": [],
+  "all_signed": false,
+  "inner_within_1mT": false
+ },
+ "S33": {
+  "trace_legal": true,
+  "endpoints": {
+   "inner ascending low": {
+    "sign": "ABSENT",
+    "width": null
+   },
+   "inner ascending high": {
+    "sign": "ABSENT",
+    "width": null
+   },
+   "inner descending high": {
+    "sign": "ABSENT",
+    "width": null
+   },
+   "inner descending low": {
+    "sign": "ABSENT",
+    "width": null
+   },
+   "outer ascending": {
+    "sign": "POS",
+    "width": 1.168947945243869,
+    "lo": 1.414781509108286,
+    "hi": 2.583729454352155,
+    "evidence": [
+     {
+      "kind": "two-time",
+      "field": 8.0,
+      "sign": "POS"
+     },
+     {
+      "kind": "single",
+      "field": 1.0,
+      "sign": "NEG"
+     },
+     {
+      "kind": "single",
+      "field": 6.0,
+      "sign": "NEG"
+     }
+    ]
+   },
+   "outer descending": {
+    "sign": "NEG",
+    "width": 1.168933837075098,
+    "lo": -2.597501901658027,
+    "hi": -1.4285680645829293,
+    "evidence": [
+     {
+      "kind": "two-time",
+      "field": -8.0,
+      "sign": "NEG"
+     },
+     {
+      "kind": "single",
+      "field": -1.0,
+      "sign": "POS"
+     },
+     {
+      "kind": "single",
+      "field": -6.0,
+      "sign": "POS"
+     },
+     {
+      "kind": "single",
+      "field": -16.0,
+      "sign": "NEG"
+     }
+    ]
+   }
+  },
+  "inner_widths_mT": [],
+  "all_signed": false,
+  "inner_within_1mT": false
+ },
+ "S34": {
+  "trace_legal": true,
+  "endpoints": {
+   "inner ascending low": {
+    "sign": "ABSENT",
+    "width": null,
+    "lo": null,
+    "hi": null
+   },
+   "inner ascending high": {
+    "sign": "POS",
+    "width": 1.165630850342924,
+    "lo": 1.6738826699861649,
+    "hi": 2.839513520329089
+   },
+   "inner descending high": {
+    "sign": "POS",
+    "width": 1.2857871809144326,
+    "lo": 0.09987884071817783,
+    "hi": 1.3856660216326104
+   },
+   "inner descending low": {
+    "sign": "NEG",
+    "width": 1.165940795819916,
+    "lo": -2.844171882258667,
+    "hi": -1.6782310864387509
+   },
+   "outer ascending": {
+    "sign": "NEG",
+    "width": 1.1826303211289355,
+    "lo": -8.58414507894922,
+    "hi": -7.4015147578202845,
+    "evidence": [
+     {
+      "kind": "two-time",
+      "field": 3.0,
+      "sign": "NEG"
+     },
+     {
+      "kind": "two-time",
+      "field": 4.0,
+      "sign": "NEG"
+     },
+     {
+      "kind": "single",
+      "field": 6.0,
+      "sign": "NEG"
+     },
+     {
+      "kind": "single",
+      "field": 9.0,
+      "sign": "POS"
+     }
+    ]
+   },
+   "outer descending": {
+    "sign": "POS",
+    "width": 1.1816880253218622,
+    "lo": 7.3907896826113,
+    "hi": 8.572477707933162,
+    "evidence": [
+     {
+      "kind": "two-time",
+      "field": -3.0,
+      "sign": "POS"
+     },
+     {
+      "kind": "two-time",
+      "field": -4.0,
+      "sign": "POS"
+     },
+     {
+      "kind": "single",
+      "field": -6.0,
+      "sign": "POS"
+     },
+     {
+      "kind": "single",
+      "field": -9.0,
+      "sign": "NEG"
+     },
+     {
+      "kind": "single",
+      "field": -16.0,
+      "sign": "NEG"
+     }
+    ]
+   }
+  },
+  "inner_widths_mT": [
+   1.165630850342924,
+   1.2857871809144326,
+   1.165940795819916
+  ],
+  "all_signed": false,
+  "inner_within_1mT": false
+ },
+ "S35": {
+  "trace_legal": true,
+  "endpoints": {
+   "inner ascending low": {
+    "sign": "ABSENT",
+    "width": null,
+    "lo": null,
+    "hi": null
+   },
+   "inner ascending high": {
+    "sign": "ABSENT",
+    "width": null
+   },
+   "inner descending high": {
+    "sign": "POS",
+    "width": 0.4505818823322326,
+    "lo": 0.5237203397310188,
+    "hi": 0.9743022220632515
+   },
+   "inner descending low": {
+    "sign": "ABSENT",
+    "width": null
+   },
+   "outer ascending": {
+    "sign": "NEG",
+    "width": 0.4776523193391604,
+    "lo": -10.753937123847045,
+    "hi": -10.276284804507885,
+    "evidence": [
+     {
+      "kind": "two-time",
+      "field": 3.0,
+      "sign": "NEG"
+     },
+     {
+      "kind": "single",
+      "field": 4.0,
+      "sign": "NEG"
+     }
+    ]
+   },
+   "outer descending": {
+    "sign": "POS",
+    "width": 0.4773037591739726,
+    "lo": 10.247968723026347,
+    "hi": 10.72527248220032,
+    "evidence": [
+     {
+      "kind": "two-time",
+      "field": -3.0,
+      "sign": "POS"
+     },
+     {
+      "kind": "single",
+      "field": -4.0,
+      "sign": "POS"
+     },
+     {
+      "kind": "single",
+      "field": -16.0,
+      "sign": "NEG"
+     }
+    ]
+   }
+  },
+  "inner_widths_mT": [
+   0.4505818823322326
+  ],
+  "all_signed": false,
+  "inner_within_1mT": true
+ },
+ "S36": {
+  "trace_legal": true,
+  "endpoints": {
+   "inner ascending low": {
+    "sign": "NEG",
+    "width": 0.8761364405351715,
+    "lo": -1.1813329836537898,
+    "hi": -0.3051965431186183
+   },
+   "inner ascending high": {
+    "sign": "POS",
+    "width": 0.805711971141112,
+    "lo": 1.8502840906707108,
+    "hi": 2.655996061811823
+   },
+   "inner descending high": {
+    "sign": "POS",
+    "width": 0.8761018545209702,
+    "lo": 0.3066459720416463,
+    "hi": 1.1827478265626166
+   },
+   "inner descending low": {
+    "sign": "NEG",
+    "width": 0.805707655135879,
+    "lo": -2.6560927974042583,
+    "hi": -1.8503851422683792
+   },
+   "outer ascending": {
+    "sign": "NEG",
+    "width": 0.8074471444914231,
+    "lo": -10.914548041609617,
+    "hi": -10.107100897118194,
+    "evidence": [
+     {
+      "kind": "two-time",
+      "field": 3.0,
+      "sign": "NEG"
+     },
+     {
+      "kind": "two-time",
+      "field": 4.0,
+      "sign": "NEG"
+     },
+     {
+      "kind": "single",
+      "field": 6.0,
+      "sign": "NEG"
+     },
+     {
+      "kind": "single",
+      "field": 9.0,
+      "sign": "POS"
+     }
+    ]
+   },
+   "outer descending": {
+    "sign": "POS",
+    "width": 0.8068089444694291,
+    "lo": 10.070057321178465,
+    "hi": 10.876866265647894,
+    "evidence": [
+     {
+      "kind": "two-time",
+      "field": -3.0,
+      "sign": "POS"
+     },
+     {
+      "kind": "two-time",
+      "field": -4.0,
+      "sign": "POS"
+     },
+     {
+      "kind": "single",
+      "field": -6.0,
+      "sign": "POS"
+     },
+     {
+      "kind": "single",
+      "field": -9.0,
+      "sign": "NEG"
+     },
+     {
+      "kind": "single",
+      "field": -16.0,
+      "sign": "NEG"
+     }
+    ]
+   }
+  },
+  "inner_widths_mT": [
+   0.8761364405351715,
+   0.805711971141112,
+   0.8761018545209702,
+   0.805707655135879
+  ],
+  "all_signed": true,
+  "inner_within_1mT": true
+ },
+ "S37": {
+  "trace_legal": true,
+  "endpoints": {
+   "inner ascending low": {
+    "sign": "NEG",
+    "width": 1.2282971915749714,
+    "lo": -4.716307129355566,
+    "hi": -3.4880099377805944
+   },
+   "inner ascending high": {
+    "sign": "NEG",
+    "width": 1.143566295103204,
+    "lo": -1.6734373477880915,
+    "hi": -0.5298710526848874
+   },
+   "inner descending high": {
+    "sign": "POS",
+    "width": 1.228252754684409,
+    "lo": 3.4922522547247064,
+    "hi": 4.720505009409115
+   },
+   "inner descending low": {
+    "sign": "POS",
+    "width": 1.1441972002793408,
+    "lo": 0.5206972900647421,
+    "hi": 1.6648944903440828
+   },
+   "outer ascending": {
+    "sign": "NEG",
+    "width": 1.1826303211289355,
+    "lo": -8.58414507894922,
+    "hi": -7.4015147578202845,
+    "evidence": [
+     {
+      "kind": "two-time",
+      "field": 3.0,
+      "sign": "NEG"
+     },
+     {
+      "kind": "two-time",
+      "field": 4.0,
+      "sign": "NEG"
+     },
+     {
+      "kind": "single",
+      "field": 6.0,
+      "sign": "NEG"
+     },
+     {
+      "kind": "single",
+      "field": 9.0,
+      "sign": "POS"
+     }
+    ]
+   },
+   "outer descending": {
+    "sign": "POS",
+    "width": 1.1816880253218622,
+    "lo": 7.3907896826113,
+    "hi": 8.572477707933162,
+    "evidence": [
+     {
+      "kind": "two-time",
+      "field": -3.0,
+      "sign": "POS"
+     },
+     {
+      "kind": "two-time",
+      "field": -4.0,
+      "sign": "POS"
+     },
+     {
+      "kind": "single",
+      "field": -6.0,
+      "sign": "POS"
+     },
+     {
+      "kind": "single",
+      "field": -9.0,
+      "sign": "NEG"
+     },
+     {
+      "kind": "single",
+      "field": -16.0,
+      "sign": "NEG"
+     }
+    ]
+   }
+  },
+  "inner_widths_mT": [
+   1.2282971915749714,
+   1.143566295103204,
+   1.228252754684409,
+   1.1441972002793408
+  ],
+  "all_signed": true,
+  "inner_within_1mT": false
+ },
+ "S38": {
+  "trace_legal": false,
+  "endpoints": {
+   "inner ascending low": {
+    "sign": "NEG",
+    "width": 1.3410568243430885,
+    "lo": -1.4035582805282294,
+    "hi": -0.06250145618514096
+   },
+   "inner ascending high": {
+    "sign": "POS",
+    "width": 1.187563866125117,
+    "lo": 1.663224082521617,
+    "hi": 2.850787948646734
+   },
+   "inner descending high": {
+    "sign": "POS",
+    "width": 1.3409896199404976,
+    "lo": 0.06642555096558926,
+    "hi": 1.407415170906087
+   },
+   "inner descending low": {
+    "sign": "NEG",
+    "width": 1.220920872520633,
+    "lo": -2.8755958504014587,
+    "hi": -1.6546749778808256
+   },
+   "outer ascending": {
+    "sign": "NEG",
+    "width": 1.2333478633034929,
+    "lo": -8.608994924403998,
+    "hi": -7.375647061100505,
+    "evidence": [
+     {
+      "kind": "two-time",
+      "field": 3.0,
+      "sign": "NEG"
+     },
+     {
+      "kind": "two-time",
+      "field": 4.0,
+      "sign": "NEG"
+     },
+     {
+      "kind": "single",
+      "field": 6.0,
+      "sign": "NEG"
+     },
+     {
+      "kind": "single",
+      "field": 9.0,
+      "sign": "POS"
+     }
+    ]
+   },
+   "outer descending": {
+    "sign": "POS",
+    "width": 1.2430568252588543,
+    "lo": 7.3588411537152325,
+    "hi": 8.601897978974087,
+    "evidence": [
+     {
+      "kind": "two-time",
+      "field": -3.0,
+      "sign": "POS"
+     },
+     {
+      "kind": "two-time",
+      "field": -4.0,
+      "sign": "POS"
+     },
+     {
+      "kind": "single",
+      "field": -6.0,
+      "sign": "POS"
+     },
+     {
+      "kind": "single",
+      "field": -9.0,
+      "sign": "NEG"
+     },
+     {
+      "kind": "single",
+      "field": -16.0,
+      "sign": "NEG"
+     }
+    ]
+   }
+  },
+  "inner_widths_mT": [
+   1.3410568243430885,
+   1.187563866125117,
+   1.3409896199404976,
+   1.220920872520633
+  ],
+  "all_signed": true,
+  "inner_within_1mT": false
+ }
+}

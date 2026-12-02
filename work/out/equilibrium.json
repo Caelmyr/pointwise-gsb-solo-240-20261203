@@ -1,0 +1,1879 @@
+{
+ "S31": {
+  "audit": {
+   "continuous": true,
+   "direction_changes": 1,
+   "turn_at_mT": 16.0,
+   "single_positive_turn": true,
+   "legs_monotone_in_order": true,
+   "speed_ok": true,
+   "start_mT": -16.0,
+   "end_mT": -16.0
+  },
+  "clock_bad": [],
+  "same_hold_pairs": [
+   {
+    "field": 3.0,
+    "branch": "ascending",
+    "e0": "up-03-0",
+    "e1": "up-03-1",
+    "wait0": 0.0,
+    "wait1": 1.75,
+    "dt": 1.75,
+    "zones": {
+     "inner": {
+      "lo": -1.3821233031586775,
+      "hi": -0.09627735813645777,
+      "sign": "NEG"
+     },
+     "outer": {
+      "lo": -11.089675189783511,
+      "hi": -9.90200558196253,
+      "sign": "NEG"
+     }
+    }
+   },
+   {
+    "field": 4.0,
+    "branch": "ascending",
+    "e0": "up-04-0",
+    "e1": "up-04-1",
+    "wait0": 0.0,
+    "wait1": 1.75,
+    "dt": 1.75,
+    "zones": {
+     "inner": {
+      "lo": 1.6738826699861649,
+      "hi": 2.839513520329089,
+      "sign": "POS"
+     },
+     "outer": {
+      "lo": -8.58414507894922,
+      "hi": -7.4015147578202845,
+      "sign": "NEG"
+     }
+    }
+   },
+   {
+    "field": -3.0,
+    "branch": "descending",
+    "e0": "dn-03-0",
+    "e1": "dn-03-1",
+    "wait0": 0.0,
+    "wait1": 1.75,
+    "dt": 1.75,
+    "zones": {
+     "inner": {
+      "lo": 0.09987884071817783,
+      "hi": 1.3856660216326104,
+      "sign": "POS"
+     },
+     "outer": {
+      "lo": 9.881814143604863,
+      "hi": 11.06830836779939,
+      "sign": "POS"
+     }
+    }
+   },
+   {
+    "field": -4.0,
+    "branch": "descending",
+    "e0": "dn-04-0",
+    "e1": "dn-04-1",
+    "wait0": 0.0,
+    "wait1": 1.75,
+    "dt": 1.75,
+    "zones": {
+     "inner": {
+      "lo": -2.844171882258667,
+      "hi": -1.6782310864387509,
+      "sign": "NEG"
+     },
+     "outer": {
+      "lo": 7.3907896826113,
+      "hi": 8.572477707933162,
+      "sign": "POS"
+     }
+    }
+   }
+  ],
+  "single_envelopes": [
+   {
+    "id": "up-start",
+    "field": -16.0,
+    "branch": "ascending",
+    "wait": 6.0,
+    "zones": {
+     "inner": {
+      "lo": -17.89949810811154,
+      "hi": -14.118627648255373,
+      "sign": "NEG"
+     },
+     "outer": {
+      "lo": -16.928481246974247,
+      "hi": -13.103244010080122,
+      "sign": "NEG"
+     }
+    }
+   },
+   {
+    "id": "up-06-0",
+    "field": 6.0,
+    "branch": "ascending",
+    "wait": 5.0,
+    "zones": {
+     "inner": {
+      "lo": 4.618702640666198,
+      "hi": 10.537260547445534,
+      "sign": "POS"
+     },
+     "outer": {
+      "lo": -6.4821354748066184,
+      "hi": -0.5195258157255593,
+      "sign": "NEG"
+     }
+    }
+   },
+   {
+    "id": "up-09-0",
+    "field": 9.0,
+    "branch": "ascending",
+    "wait": 5.5,
+    "zones": {
+     "inner": {
+      "lo": 13.177561801705812,
+      "hi": 17.897119210951605,
+      "sign": "POS"
+     },
+     "outer": {
+      "lo": 1.6601349640047505,
+      "hi": 6.423318926177961,
+      "sign": "POS"
+     }
+    }
+   },
+   {
+    "id": "up-end",
+    "field": 16.0,
+    "branch": "ascending",
+    "wait": 0.0,
+    "zones": {
+     "inner": {
+      "lo": -16.21251690808103,
+      "hi": 48.189008466084815,
+      "sign": "UNRESOLVED"
+     },
+     "outer": {
+      "lo": -17.598079102818474,
+      "hi": 46.84724988924705,
+      "sign": "UNRESOLVED"
+     }
+    }
+   },
+   {
+    "id": "dn-start",
+    "field": 16.0,
+    "branch": "descending",
+    "wait": 6.0,
+    "zones": {
+     "inner": {
+      "lo": 14.109804394384112,
+      "hi": 17.89075900689111,
+      "sign": "POS"
+     },
+     "outer": {
+      "lo": 13.060503161814148,
+      "hi": 16.885274255900537,
+      "sign": "POS"
+     }
+    }
+   },
+   {
+    "id": "dn-06-0",
+    "field": -6.0,
+    "branch": "descending",
+    "wait": 5.0,
+    "zones": {
+     "inner": {
+      "lo": -10.53626794842018,
+      "hi": -4.617759317069481,
+      "sign": "NEG"
+     },
+     "outer": {
+      "lo": 0.5050903885761304,
+      "hi": 6.467593898605488,
+      "sign": "POS"
+     }
+    }
+   },
+   {
+    "id": "dn-09-0",
+    "field": -9.0,
+    "branch": "descending",
+    "wait": 5.5,
+    "zones": {
+     "inner": {
+      "lo": -17.893251456498668,
+      "hi": -13.173786112993463,
+      "sign": "NEG"
+     },
+     "outer": {
+      "lo": -6.4384099632867855,
+      "hi": -1.675102307209229,
+      "sign": "NEG"
+     }
+    }
+   },
+   {
+    "id": "dn-end",
+    "field": -16.0,
+    "branch": "descending",
+    "wait": 6.0,
+    "zones": {
+     "inner": {
+      "lo": -17.881072507892153,
+      "hi": -14.100207906004485,
+      "sign": "NEG"
+     },
+     "outer": {
+      "lo": -16.559811644472955,
+      "hi": -12.734594591142697,
+      "sign": "NEG"
+     }
+    }
+   }
+  ]
+ },
+ "S32": {
+  "audit": {
+   "continuous": true,
+   "direction_changes": 1,
+   "turn_at_mT": 16.0,
+   "single_positive_turn": true,
+   "legs_monotone_in_order": true,
+   "speed_ok": true,
+   "start_mT": -16.0,
+   "end_mT": -16.0
+  },
+  "clock_bad": [],
+  "same_hold_pairs": [],
+  "single_envelopes": [
+   {
+    "id": "up-start",
+    "field": -16.0,
+    "branch": "ascending",
+    "wait": 6.0,
+    "zones": {
+     "inner": {
+      "lo": -17.904907321752404,
+      "hi": -14.101416947404061,
+      "sign": "NEG"
+     },
+     "outer": {
+      "lo": -16.937544706002598,
+      "hi": -13.087055813589922,
+      "sign": "NEG"
+     }
+    }
+   },
+   {
+    "id": "up-03-0",
+    "field": 3.0,
+    "branch": "ascending",
+    "wait": 8.5,
+    "zones": {
+     "inner": {
+      "lo": -1.642311117455773,
+      "hi": -0.22641635662339826,
+      "sign": "NEG"
+     },
+     "outer": {
+      "lo": -11.30393286930778,
+      "hi": -9.840930187038058,
+      "sign": "NEG"
+     }
+    }
+   },
+   {
+    "id": "up-04-0",
+    "field": 4.0,
+    "branch": "ascending",
+    "wait": 7.0,
+    "zones": {
+     "inner": {
+      "lo": 0.9081387014343105,
+      "hi": 3.401728740342519,
+      "sign": "POS"
+     },
+     "outer": {
+      "lo": -9.352271097977297,
+      "hi": -6.8117253621060705,
+      "sign": "NEG"
+     }
+    }
+   },
+   {
+    "id": "up-09-0",
+    "field": 9.0,
+    "branch": "ascending",
+    "wait": 1.0,
+    "zones": {
+     "inner": {
+      "lo": -10.547730706259799,
+      "hi": 29.076513707973128,
+      "sign": "UNRESOLVED"
+     },
+     "outer": {
+      "lo": -21.5717763287152,
+      "hi": 18.099017825752025,
+      "sign": "UNRESOLVED"
+     }
+    }
+   },
+   {
+    "id": "up-end",
+    "field": 16.0,
+    "branch": "ascending",
+    "wait": 0.0,
+    "zones": {
+     "inner": {
+      "lo": -16.40273756356669,
+      "hi": 48.02141424692212,
+      "sign": "UNRESOLVED"
+     },
+     "outer": {
+      "lo": -17.76430850674119,
+      "hi": 46.706224415570205,
+      "sign": "UNRESOLVED"
+     }
+    }
+   },
+   {
+    "id": "dn-start",
+    "field": 16.0,
+    "branch": "descending",
+    "wait": 6.0,
+    "zones": {
+     "inner": {
+      "lo": 14.08596125854608,
+      "hi": 17.88954843202541,
+      "sign": "POS"
+     },
+     "outer": {
+      "lo": 13.042394751872623,
+      "hi": 16.89237653900013,
+      "sign": "POS"
+     }
+    }
+   },
+   {
+    "id": "dn-03-0",
+    "field": -3.0,
+    "branch": "descending",
+    "wait": 8.5,
+    "zones": {
+     "inner": {
+      "lo": 0.2137691281733764,
+      "hi": 1.629674005040323,
+      "sign": "POS"
+     },
+     "outer": {
+      "lo": 9.819391957816423,
+      "hi": 11.28205139590426,
+      "sign": "POS"
+     }
+    }
+   },
+   {
+    "id": "dn-04-0",
+    "field": -4.0,
+    "branch": "descending",
+    "wait": 7.0,
+    "zones": {
+     "inner": {
+      "lo": -3.401577313877036,
+      "hi": -0.9080052679427595,
+      "sign": "NEG"
+     },
+     "outer": {
+      "lo": 6.793181202901432,
+      "hi": 9.333469434446899,
+      "sign": "POS"
+     }
+    }
+   },
+   {
+    "id": "dn-09-0",
+    "field": -9.0,
+    "branch": "descending",
+    "wait": 1.0,
+    "zones": {
+     "inner": {
+      "lo": -29.08115418856021,
+      "hi": 10.543028350149243,
+      "sign": "UNRESOLVED"
+     },
+     "outer": {
+      "lo": -18.12078145634551,
+      "hi": 21.54996637118373,
+      "sign": "UNRESOLVED"
+     }
+    }
+   },
+   {
+    "id": "dn-end",
+    "field": -16.0,
+    "branch": "descending",
+    "wait": 6.0,
+    "zones": {
+     "inner": {
+      "lo": -17.719806966052,
+      "hi": -13.916325488801634,
+      "sign": "NEG"
+     },
+     "outer": {
+      "lo": -16.412695609911307,
+      "hi": -12.562232587462484,
+      "sign": "NEG"
+     }
+    }
+   }
+  ]
+ },
+ "S33": {
+  "audit": {
+   "continuous": true,
+   "direction_changes": 1,
+   "turn_at_mT": 16.0,
+   "single_positive_turn": true,
+   "legs_monotone_in_order": true,
+   "speed_ok": true,
+   "start_mT": -16.0,
+   "end_mT": -16.0
+  },
+  "clock_bad": [],
+  "same_hold_pairs": [
+   {
+    "field": 7.0,
+    "branch": "ascending",
+    "e0": "up-07-0",
+    "e1": "up-07-1",
+    "wait0": 0.0,
+    "wait1": 1.75,
+    "dt": 1.75,
+    "zones": {
+     "inner": {
+      "lo": 10.734017039657257,
+      "hi": 11.795525087107507,
+      "sign": "POS"
+     },
+     "outer": {
+      "lo": -1.0803823766777276,
+      "hi": 0.07259357014814845,
+      "sign": "UNRESOLVED"
+     }
+    }
+   },
+   {
+    "field": 8.0,
+    "branch": "ascending",
+    "e0": "up-08-0",
+    "e1": "up-08-1",
+    "wait0": 0.0,
+    "wait1": 1.75,
+    "dt": 1.75,
+    "zones": {
+     "inner": {
+      "lo": 13.716784566174091,
+      "hi": 14.796854768521161,
+      "sign": "POS"
+     },
+     "outer": {
+      "lo": 1.414781509108286,
+      "hi": 2.583729454352155,
+      "sign": "POS"
+     }
+    }
+   },
+   {
+    "field": -7.0,
+    "branch": "descending",
+    "e0": "dn-07-0",
+    "e1": "dn-07-1",
+    "wait0": 0.0,
+    "wait1": 1.75,
+    "dt": 1.75,
+    "zones": {
+     "inner": {
+      "lo": -11.79347934707115,
+      "hi": -10.732129252735094,
+      "sign": "NEG"
+     },
+     "outer": {
+      "lo": -0.09292997238670281,
+      "hi": 1.0598793876418786,
+      "sign": "UNRESOLVED"
+     }
+    }
+   },
+   {
+    "field": -8.0,
+    "branch": "descending",
+    "e0": "dn-08-0",
+    "e1": "dn-08-1",
+    "wait0": 0.0,
+    "wait1": 1.75,
+    "dt": 1.75,
+    "zones": {
+     "inner": {
+      "lo": -14.788380480434284,
+      "hi": -13.708486669623577,
+      "sign": "NEG"
+     },
+     "outer": {
+      "lo": -2.597501901658027,
+      "hi": -1.4285680645829293,
+      "sign": "NEG"
+     }
+    }
+   }
+  ],
+  "single_envelopes": [
+   {
+    "id": "up-start",
+    "field": -16.0,
+    "branch": "ascending",
+    "wait": 6.0,
+    "zones": {
+     "inner": {
+      "lo": -17.89949810811154,
+      "hi": -14.118627648255373,
+      "sign": "NEG"
+     },
+     "outer": {
+      "lo": -16.928481246974247,
+      "hi": -13.103244010080122,
+      "sign": "NEG"
+     }
+    }
+   },
+   {
+    "id": "up-01-0",
+    "field": 1.0,
+    "branch": "ascending",
+    "wait": 6.0,
+    "zones": {
+     "inner": {
+      "lo": -9.053070613770752,
+      "hi": -5.272515263464389,
+      "sign": "NEG"
+     },
+     "outer": {
+      "lo": -16.928481246974247,
+      "hi": -13.103244010080122,
+      "sign": "NEG"
+     }
+    }
+   },
+   {
+    "id": "up-06-0",
+    "field": 6.0,
+    "branch": "ascending",
+    "wait": 6.0,
+    "zones": {
+     "inner": {
+      "lo": 5.735733381000304,
+      "hi": 9.51634345731859,
+      "sign": "POS"
+     },
+     "outer": {
+      "lo": -5.41963691519474,
+      "hi": -1.5949822153160704,
+      "sign": "NEG"
+     }
+    }
+   },
+   {
+    "id": "up-end",
+    "field": 16.0,
+    "branch": "ascending",
+    "wait": 0.0,
+    "zones": {
+     "inner": {
+      "lo": -16.29032919029017,
+      "hi": 48.11119623530068,
+      "sign": "UNRESOLVED"
+     },
+     "outer": {
+      "lo": -17.691847536149627,
+      "hi": 46.75347787136161,
+      "sign": "UNRESOLVED"
+     }
+    }
+   },
+   {
+    "id": "dn-start",
+    "field": 16.0,
+    "branch": "descending",
+    "wait": 6.0,
+    "zones": {
+     "inner": {
+      "lo": 14.104206513303707,
+      "hi": 17.885165587295223,
+      "sign": "POS"
+     },
+     "outer": {
+      "lo": 13.047106735409004,
+      "hi": 16.871877298042616,
+      "sign": "POS"
+     }
+    }
+   },
+   {
+    "id": "dn-01-0",
+    "field": -1.0,
+    "branch": "descending",
+    "wait": 6.0,
+    "zones": {
+     "inner": {
+      "lo": 5.267200019019248,
+      "hi": 9.047797184396495,
+      "sign": "POS"
+     },
+     "outer": {
+      "lo": 13.073899621121821,
+      "hi": 16.898671247329272,
+      "sign": "POS"
+     }
+    }
+   },
+   {
+    "id": "dn-06-0",
+    "field": -6.0,
+    "branch": "descending",
+    "wait": 6.0,
+    "zones": {
+     "inner": {
+      "lo": -9.515338832110423,
+      "hi": -5.734778321388878,
+      "sign": "NEG"
+     },
+     "outer": {
+      "lo": 1.5673489378691097,
+      "hi": 5.391909233026452,
+      "sign": "POS"
+     }
+    }
+   },
+   {
+    "id": "dn-end",
+    "field": -16.0,
+    "branch": "descending",
+    "wait": 6.0,
+    "zones": {
+     "inner": {
+      "lo": -17.796859304471624,
+      "hi": -14.015999514813334,
+      "sign": "NEG"
+     },
+     "outer": {
+      "lo": -16.465838201459924,
+      "hi": -12.640627733799786,
+      "sign": "NEG"
+     }
+    }
+   }
+  ]
+ },
+ "S34": {
+  "audit": {
+   "continuous": true,
+   "direction_changes": 1,
+   "turn_at_mT": 16.0,
+   "single_positive_turn": true,
+   "legs_monotone_in_order": true,
+   "speed_ok": true,
+   "start_mT": -16.0,
+   "end_mT": -16.0
+  },
+  "clock_bad": [],
+  "same_hold_pairs": [
+   {
+    "field": 3.0,
+    "branch": "ascending",
+    "e0": "up-03-0",
+    "e1": "up-03-1",
+    "wait0": 0.0,
+    "wait1": 1.75,
+    "dt": 1.75,
+    "zones": {
+     "inner": {
+      "lo": null,
+      "hi": null,
+      "sign": "ABSENT",
+      "why": [
+       "Original masked",
+       "Required comparison frame absent at this pixel"
+      ]
+     },
+     "outer": {
+      "lo": -11.089675189783511,
+      "hi": -9.90200558196253,
+      "sign": "NEG"
+     }
+    }
+   },
+   {
+    "field": 4.0,
+    "branch": "ascending",
+    "e0": "up-04-0",
+    "e1": "up-04-1",
+    "wait0": 0.0,
+    "wait1": 1.75,
+    "dt": 1.75,
+    "zones": {
+     "inner": {
+      "lo": 1.6738826699861649,
+      "hi": 2.839513520329089,
+      "sign": "POS"
+     },
+     "outer": {
+      "lo": -8.58414507894922,
+      "hi": -7.4015147578202845,
+      "sign": "NEG"
+     }
+    }
+   },
+   {
+    "field": -3.0,
+    "branch": "descending",
+    "e0": "dn-03-0",
+    "e1": "dn-03-1",
+    "wait0": 0.0,
+    "wait1": 1.75,
+    "dt": 1.75,
+    "zones": {
+     "inner": {
+      "lo": 0.09987884071817783,
+      "hi": 1.3856660216326104,
+      "sign": "POS"
+     },
+     "outer": {
+      "lo": 9.881814143604863,
+      "hi": 11.06830836779939,
+      "sign": "POS"
+     }
+    }
+   },
+   {
+    "field": -4.0,
+    "branch": "descending",
+    "e0": "dn-04-0",
+    "e1": "dn-04-1",
+    "wait0": 0.0,
+    "wait1": 1.75,
+    "dt": 1.75,
+    "zones": {
+     "inner": {
+      "lo": -2.844171882258667,
+      "hi": -1.6782310864387509,
+      "sign": "NEG"
+     },
+     "outer": {
+      "lo": 7.3907896826113,
+      "hi": 8.572477707933162,
+      "sign": "POS"
+     }
+    }
+   }
+  ],
+  "single_envelopes": [
+   {
+    "id": "up-start",
+    "field": -16.0,
+    "branch": "ascending",
+    "wait": 6.0,
+    "zones": {
+     "inner": {
+      "lo": -17.89949810811154,
+      "hi": -14.118627648255373,
+      "sign": "NEG"
+     },
+     "outer": {
+      "lo": -16.928481246974247,
+      "hi": -13.103244010080122,
+      "sign": "NEG"
+     }
+    }
+   },
+   {
+    "id": "up-06-0",
+    "field": 6.0,
+    "branch": "ascending",
+    "wait": 5.0,
+    "zones": {
+     "inner": {
+      "lo": 4.618702640666198,
+      "hi": 10.537260547445534,
+      "sign": "POS"
+     },
+     "outer": {
+      "lo": -6.4821354748066184,
+      "hi": -0.5195258157255593,
+      "sign": "NEG"
+     }
+    }
+   },
+   {
+    "id": "up-09-0",
+    "field": 9.0,
+    "branch": "ascending",
+    "wait": 5.5,
+    "zones": {
+     "inner": {
+      "lo": 13.177561801705812,
+      "hi": 17.897119210951605,
+      "sign": "POS"
+     },
+     "outer": {
+      "lo": 1.6601349640047505,
+      "hi": 6.423318926177961,
+      "sign": "POS"
+     }
+    }
+   },
+   {
+    "id": "up-end",
+    "field": 16.0,
+    "branch": "ascending",
+    "wait": 0.0,
+    "zones": {
+     "inner": {
+      "lo": -16.21251690808103,
+      "hi": 48.189008466084815,
+      "sign": "UNRESOLVED"
+     },
+     "outer": {
+      "lo": -17.598079102818474,
+      "hi": 46.84724988924705,
+      "sign": "UNRESOLVED"
+     }
+    }
+   },
+   {
+    "id": "dn-start",
+    "field": 16.0,
+    "branch": "descending",
+    "wait": 6.0,
+    "zones": {
+     "inner": {
+      "lo": 14.109804394384112,
+      "hi": 17.89075900689111,
+      "sign": "POS"
+     },
+     "outer": {
+      "lo": 13.060503161814148,
+      "hi": 16.885274255900537,
+      "sign": "POS"
+     }
+    }
+   },
+   {
+    "id": "dn-06-0",
+    "field": -6.0,
+    "branch": "descending",
+    "wait": 5.0,
+    "zones": {
+     "inner": {
+      "lo": -10.53626794842018,
+      "hi": -4.617759317069481,
+      "sign": "NEG"
+     },
+     "outer": {
+      "lo": 0.5050903885761304,
+      "hi": 6.467593898605488,
+      "sign": "POS"
+     }
+    }
+   },
+   {
+    "id": "dn-09-0",
+    "field": -9.0,
+    "branch": "descending",
+    "wait": 5.5,
+    "zones": {
+     "inner": {
+      "lo": -17.893251456498668,
+      "hi": -13.173786112993463,
+      "sign": "NEG"
+     },
+     "outer": {
+      "lo": -6.4384099632867855,
+      "hi": -1.675102307209229,
+      "sign": "NEG"
+     }
+    }
+   },
+   {
+    "id": "dn-end",
+    "field": -16.0,
+    "branch": "descending",
+    "wait": 6.0,
+    "zones": {
+     "inner": {
+      "lo": -17.881072507892153,
+      "hi": -14.100207906004485,
+      "sign": "NEG"
+     },
+     "outer": {
+      "lo": -16.559811644472955,
+      "hi": -12.734594591142697,
+      "sign": "NEG"
+     }
+    }
+   }
+  ]
+ },
+ "S35": {
+  "audit": {
+   "continuous": true,
+   "direction_changes": 1,
+   "turn_at_mT": 16.0,
+   "single_positive_turn": true,
+   "legs_monotone_in_order": true,
+   "speed_ok": true,
+   "start_mT": -16.0,
+   "end_mT": -16.0
+  },
+  "clock_bad": [],
+  "same_hold_pairs": [
+   {
+    "field": 3.0,
+    "branch": "ascending",
+    "e0": "up-03-0",
+    "e1": "up-03-1",
+    "wait0": 0.0,
+    "wait1": 8.200000000000003,
+    "dt": 8.200000000000003,
+    "zones": {
+     "inner": {
+      "lo": null,
+      "hi": null,
+      "sign": "ABSENT",
+      "why": [
+       "Original masked",
+       "Required comparison frame absent at this pixel"
+      ]
+     },
+     "outer": {
+      "lo": -10.753937123847045,
+      "hi": -10.276284804507885,
+      "sign": "NEG"
+     }
+    }
+   },
+   {
+    "field": -3.0,
+    "branch": "descending",
+    "e0": "dn-03-0",
+    "e1": "dn-03-1",
+    "wait0": 0.0,
+    "wait1": 8.199999999999989,
+    "dt": 8.199999999999989,
+    "zones": {
+     "inner": {
+      "lo": 0.5237203397310188,
+      "hi": 0.9743022220632515,
+      "sign": "POS"
+     },
+     "outer": {
+      "lo": 10.247968723026347,
+      "hi": 10.72527248220032,
+      "sign": "POS"
+     }
+    }
+   }
+  ],
+  "single_envelopes": [
+   {
+    "id": "up-start",
+    "field": -16.0,
+    "branch": "ascending",
+    "wait": 6.0,
+    "zones": {
+     "inner": {
+      "lo": -17.90435366131923,
+      "hi": -14.117283412125483,
+      "sign": "NEG"
+     },
+     "outer": {
+      "lo": -16.928444863153157,
+      "hi": -13.096287352302737,
+      "sign": "NEG"
+     }
+    }
+   },
+   {
+    "id": "up-04-0",
+    "field": 4.0,
+    "branch": "ascending",
+    "wait": 7.0,
+    "zones": {
+     "inner": {
+      "lo": 0.9209189911135756,
+      "hi": 3.3981083036966524,
+      "sign": "POS"
+     },
+     "outer": {
+      "lo": -9.343939451357148,
+      "hi": -6.8216955104849815,
+      "sign": "NEG"
+     }
+    }
+   },
+   {
+    "id": "up-09-0",
+    "field": 9.0,
+    "branch": "ascending",
+    "wait": 1.0,
+    "zones": {
+     "inner": {
+      "lo": -10.540960613212533,
+      "hi": 29.06686333273919,
+      "sign": "UNRESOLVED"
+     },
+     "outer": {
+      "lo": -21.560658315174567,
+      "hi": 18.091855108358807,
+      "sign": "UNRESOLVED"
+     }
+    }
+   },
+   {
+    "id": "up-end",
+    "field": 16.0,
+    "branch": "ascending",
+    "wait": 0.0,
+    "zones": {
+     "inner": {
+      "lo": -16.391264327718993,
+      "hi": 48.0164552823655,
+      "sign": "UNRESOLVED"
+     },
+     "outer": {
+      "lo": -17.75388873832571,
+      "hi": 46.69833927420254,
+      "sign": "UNRESOLVED"
+     }
+    }
+   },
+   {
+    "id": "dn-start",
+    "field": 16.0,
+    "branch": "descending",
+    "wait": 6.0,
+    "zones": {
+     "inner": {
+      "lo": 14.096776004863855,
+      "hi": 17.883940141031527,
+      "sign": "POS"
+     },
+     "outer": {
+      "lo": 13.05350317395405,
+      "hi": 16.88518541786401,
+      "sign": "POS"
+     }
+    }
+   },
+   {
+    "id": "dn-04-0",
+    "field": -4.0,
+    "branch": "descending",
+    "wait": 7.0,
+    "zones": {
+     "inner": {
+      "lo": -3.39803062763462,
+      "hi": -0.9208541807321271,
+      "sign": "NEG"
+     },
+     "outer": {
+      "lo": 6.803624459241783,
+      "hi": 9.32561896305117,
+      "sign": "POS"
+     }
+    }
+   },
+   {
+    "id": "dn-09-0",
+    "field": -9.0,
+    "branch": "descending",
+    "wait": 1.0,
+    "zones": {
+     "inner": {
+      "lo": -29.07182595273954,
+      "hi": 10.535949833227132,
+      "sign": "UNRESOLVED"
+     },
+     "outer": {
+      "lo": -18.105890287896877,
+      "hi": 21.546567364397113,
+      "sign": "UNRESOLVED"
+     }
+    }
+   },
+   {
+    "id": "dn-end",
+    "field": -16.0,
+    "branch": "descending",
+    "wait": 6.0,
+    "zones": {
+     "inner": {
+      "lo": -17.70226778818088,
+      "hi": -13.915213574512814,
+      "sign": "NEG"
+     },
+     "outer": {
+      "lo": -16.404856852629624,
+      "hi": -12.572718427729756,
+      "sign": "NEG"
+     }
+    }
+   }
+  ]
+ },
+ "S36": {
+  "audit": {
+   "continuous": true,
+   "direction_changes": 1,
+   "turn_at_mT": 16.0,
+   "single_positive_turn": true,
+   "legs_monotone_in_order": true,
+   "speed_ok": true,
+   "start_mT": -16.0,
+   "end_mT": -16.0
+  },
+  "clock_bad": [],
+  "same_hold_pairs": [
+   {
+    "field": 3.0,
+    "branch": "ascending",
+    "e0": "up-03-0",
+    "e1": "up-03-1",
+    "wait0": 0.0,
+    "wait1": 3.0,
+    "dt": 3.0,
+    "zones": {
+     "inner": {
+      "lo": -1.1813329836537898,
+      "hi": -0.3051965431186183,
+      "sign": "NEG"
+     },
+     "outer": {
+      "lo": -10.914548041609617,
+      "hi": -10.107100897118194,
+      "sign": "NEG"
+     }
+    }
+   },
+   {
+    "field": 4.0,
+    "branch": "ascending",
+    "e0": "up-04-0",
+    "e1": "up-04-1",
+    "wait0": 0.0,
+    "wait1": 2.75,
+    "dt": 2.75,
+    "zones": {
+     "inner": {
+      "lo": 1.8502840906707108,
+      "hi": 2.655996061811823,
+      "sign": "POS"
+     },
+     "outer": {
+      "lo": -8.429821424649194,
+      "hi": -7.586202632354615,
+      "sign": "NEG"
+     }
+    }
+   },
+   {
+    "field": -3.0,
+    "branch": "descending",
+    "e0": "dn-03-0",
+    "e1": "dn-03-1",
+    "wait0": 0.0,
+    "wait1": 3.0,
+    "dt": 3.0,
+    "zones": {
+     "inner": {
+      "lo": 0.3066459720416463,
+      "hi": 1.1827478265626166,
+      "sign": "POS"
+     },
+     "outer": {
+      "lo": 10.070057321178465,
+      "hi": 10.876866265647894,
+      "sign": "POS"
+     }
+    }
+   },
+   {
+    "field": -4.0,
+    "branch": "descending",
+    "e0": "dn-04-0",
+    "e1": "dn-04-1",
+    "wait0": 0.0,
+    "wait1": 2.75,
+    "dt": 2.75,
+    "zones": {
+     "inner": {
+      "lo": -2.6560927974042583,
+      "hi": -1.8503851422683792,
+      "sign": "NEG"
+     },
+     "outer": {
+      "lo": 7.554051539609642,
+      "hi": 8.39704901318729,
+      "sign": "POS"
+     }
+    }
+   }
+  ],
+  "single_envelopes": [
+   {
+    "id": "up-start",
+    "field": -16.0,
+    "branch": "ascending",
+    "wait": 6.0,
+    "zones": {
+     "inner": {
+      "lo": -17.902444389710457,
+      "hi": -14.102341493313762,
+      "sign": "NEG"
+     },
+     "outer": {
+      "lo": -16.93696306346052,
+      "hi": -13.090266306214717,
+      "sign": "NEG"
+     }
+    }
+   },
+   {
+    "id": "up-06-0",
+    "field": 6.0,
+    "branch": "ascending",
+    "wait": 5.0,
+    "zones": {
+     "inner": {
+      "lo": 4.735933671563346,
+      "hi": 10.67371710909204,
+      "sign": "POS"
+     },
+     "outer": {
+      "lo": -6.442995415569449,
+      "hi": -0.45896565532281874,
+      "sign": "NEG"
+     }
+    }
+   },
+   {
+    "id": "up-09-0",
+    "field": 9.0,
+    "branch": "ascending",
+    "wait": 5.5,
+    "zones": {
+     "inner": {
+      "lo": 13.17519669460132,
+      "hi": 17.91398357415123,
+      "sign": "POS"
+     },
+     "outer": {
+      "lo": 1.6478374079289497,
+      "hi": 6.4324385216939355,
+      "sign": "POS"
+     }
+    }
+   },
+   {
+    "id": "up-end",
+    "field": 16.0,
+    "branch": "ascending",
+    "wait": 0.0,
+    "zones": {
+     "inner": {
+      "lo": -16.223492768924906,
+      "hi": 48.197272701557814,
+      "sign": "UNRESOLVED"
+     },
+     "outer": {
+      "lo": -17.615596418821582,
+      "hi": 46.85114996040351,
+      "sign": "UNRESOLVED"
+     }
+    }
+   },
+   {
+    "id": "dn-start",
+    "field": 16.0,
+    "branch": "descending",
+    "wait": 6.0,
+    "zones": {
+     "inner": {
+      "lo": 14.099430492138113,
+      "hi": 17.899625595332886,
+      "sign": "POS"
+     },
+     "outer": {
+      "lo": 13.03960182011332,
+      "hi": 16.885797409346882,
+      "sign": "POS"
+     }
+    }
+   },
+   {
+    "id": "dn-06-0",
+    "field": -6.0,
+    "branch": "descending",
+    "wait": 5.0,
+    "zones": {
+     "inner": {
+      "lo": -10.672575973182543,
+      "hi": -4.734851198435651,
+      "sign": "NEG"
+     },
+     "outer": {
+      "lo": 0.4298709934523819,
+      "hi": 6.413797847445042,
+      "sign": "POS"
+     }
+    }
+   },
+   {
+    "id": "dn-09-0",
+    "field": -9.0,
+    "branch": "descending",
+    "wait": 5.5,
+    "zones": {
+     "inner": {
+      "lo": -17.910309210969032,
+      "hi": -13.171601833951485,
+      "sign": "NEG"
+     },
+     "outer": {
+      "lo": -6.461973150093112,
+      "hi": -1.6772486223238192,
+      "sign": "NEG"
+     }
+    }
+   },
+   {
+    "id": "dn-end",
+    "field": -16.0,
+    "branch": "descending",
+    "wait": 6.0,
+    "zones": {
+     "inner": {
+      "lo": -17.883097953845425,
+      "hi": -14.083000548956264,
+      "sign": "NEG"
+     },
+     "outer": {
+      "lo": -16.578049080042913,
+      "hi": -12.731372471333692,
+      "sign": "NEG"
+     }
+    }
+   }
+  ]
+ },
+ "S37": {
+  "audit": {
+   "continuous": true,
+   "direction_changes": 1,
+   "turn_at_mT": 16.0,
+   "single_positive_turn": true,
+   "legs_monotone_in_order": true,
+   "speed_ok": true,
+   "start_mT": -16.0,
+   "end_mT": -16.0
+  },
+  "clock_bad": [],
+  "same_hold_pairs": [
+   {
+    "field": 3.0,
+    "branch": "ascending",
+    "e0": "up-03-0",
+    "e1": "up-03-1",
+    "wait0": 0.0,
+    "wait1": 1.75,
+    "dt": 1.75,
+    "zones": {
+     "inner": {
+      "lo": -4.716307129355566,
+      "hi": -3.4880099377805944,
+      "sign": "NEG"
+     },
+     "outer": {
+      "lo": -11.089675189783511,
+      "hi": -9.90200558196253,
+      "sign": "NEG"
+     }
+    }
+   },
+   {
+    "field": 4.0,
+    "branch": "ascending",
+    "e0": "up-04-0",
+    "e1": "up-04-1",
+    "wait0": 0.0,
+    "wait1": 1.75,
+    "dt": 1.75,
+    "zones": {
+     "inner": {
+      "lo": -1.6734373477880915,
+      "hi": -0.5298710526848874,
+      "sign": "NEG"
+     },
+     "outer": {
+      "lo": -8.58414507894922,
+      "hi": -7.4015147578202845,
+      "sign": "NEG"
+     }
+    }
+   },
+   {
+    "field": -3.0,
+    "branch": "descending",
+    "e0": "dn-03-0",
+    "e1": "dn-03-1",
+    "wait0": 0.0,
+    "wait1": 1.75,
+    "dt": 1.75,
+    "zones": {
+     "inner": {
+      "lo": 3.4922522547247064,
+      "hi": 4.720505009409115,
+      "sign": "POS"
+     },
+     "outer": {
+      "lo": 9.881814143604863,
+      "hi": 11.06830836779939,
+      "sign": "POS"
+     }
+    }
+   },
+   {
+    "field": -4.0,
+    "branch": "descending",
+    "e0": "dn-04-0",
+    "e1": "dn-04-1",
+    "wait0": 0.0,
+    "wait1": 1.75,
+    "dt": 1.75,
+    "zones": {
+     "inner": {
+      "lo": 0.5206972900647421,
+      "hi": 1.6648944903440828,
+      "sign": "POS"
+     },
+     "outer": {
+      "lo": 7.3907896826113,
+      "hi": 8.572477707933162,
+      "sign": "POS"
+     }
+    }
+   }
+  ],
+  "single_envelopes": [
+   {
+    "id": "up-start",
+    "field": -16.0,
+    "branch": "ascending",
+    "wait": 6.0,
+    "zones": {
+     "inner": {
+      "lo": -17.89949810811154,
+      "hi": -14.118627648255373,
+      "sign": "NEG"
+     },
+     "outer": {
+      "lo": -16.928481246974247,
+      "hi": -13.103244010080122,
+      "sign": "NEG"
+     }
+    }
+   },
+   {
+    "id": "up-06-0",
+    "field": 6.0,
+    "branch": "ascending",
+    "wait": 5.0,
+    "zones": {
+     "inner": {
+      "lo": 1.2795128595221166,
+      "hi": 7.197995221534963,
+      "sign": "POS"
+     },
+     "outer": {
+      "lo": -6.4821354748066184,
+      "hi": -0.5195258157255593,
+      "sign": "NEG"
+     }
+    }
+   },
+   {
+    "id": "up-09-0",
+    "field": 9.0,
+    "branch": "ascending",
+    "wait": 5.5,
+    "zones": {
+     "inner": {
+      "lo": 10.987970955963524,
+      "hi": 15.707416490655845,
+      "sign": "POS"
+     },
+     "outer": {
+      "lo": 1.6601349640047505,
+      "hi": 6.423318926177961,
+      "sign": "POS"
+     }
+    }
+   },
+   {
+    "id": "up-end",
+    "field": 16.0,
+    "branch": "ascending",
+    "wait": 0.0,
+    "zones": {
+     "inner": {
+      "lo": -16.2782936084584,
+      "hi": 48.12323255095171,
+      "sign": "UNRESOLVED"
+     },
+     "outer": {
+      "lo": -17.598079102818474,
+      "hi": 46.84724988924705,
+      "sign": "UNRESOLVED"
+     }
+    }
+   },
+   {
+    "id": "dn-start",
+    "field": 16.0,
+    "branch": "descending",
+    "wait": 6.0,
+    "zones": {
+     "inner": {
+      "lo": 14.104206513303707,
+      "hi": 17.885165587295223,
+      "sign": "POS"
+     },
+     "outer": {
+      "lo": 13.060503161814148,
+      "hi": 16.885274255900537,
+      "sign": "POS"
+     }
+    }
+   },
+   {
+    "id": "dn-06-0",
+    "field": -6.0,
+    "branch": "descending",
+    "wait": 5.0,
+    "zones": {
+     "inner": {
+      "lo": -7.1976609159721505,
+      "hi": -1.2792076972105773,
+      "sign": "NEG"
+     },
+     "outer": {
+      "lo": 0.5050903885761304,
+      "hi": 6.467593898605488,
+      "sign": "POS"
+     }
+    }
+   },
+   {
+    "id": "dn-09-0",
+    "field": -9.0,
+    "branch": "descending",
+    "wait": 5.5,
+    "zones": {
+     "inner": {
+      "lo": -15.704537838284038,
+      "hi": -10.98517101214623,
+      "sign": "NEG"
+     },
+     "outer": {
+      "lo": -6.4384099632867855,
+      "hi": -1.675102307209229,
+      "sign": "NEG"
+     }
+    }
+   },
+   {
+    "id": "dn-end",
+    "field": -16.0,
+    "branch": "descending",
+    "wait": 6.0,
+    "zones": {
+     "inner": {
+      "lo": -17.808889648523827,
+      "hi": -14.028029172865052,
+      "sign": "NEG"
+     },
+     "outer": {
+      "lo": -16.559811644472955,
+      "hi": -12.734594591142697,
+      "sign": "NEG"
+     }
+    }
+   }
+  ]
+ },
+ "S38": {
+  "audit": {
+   "continuous": true,
+   "direction_changes": 3,
+   "turn_at_mT": 16.0,
+   "single_positive_turn": false,
+   "legs_monotone_in_order": false,
+   "speed_ok": true,
+   "start_mT": -16.0,
+   "end_mT": -16.0
+  },
+  "clock_bad": [],
+  "same_hold_pairs": [
+   {
+    "field": 3.0,
+    "branch": "ascending",
+    "e0": "up-03-0",
+    "e1": "up-03-1",
+    "wait0": 0.0,
+    "wait1": 1.75,
+    "dt": 1.75,
+    "zones": {
+     "inner": {
+      "lo": -1.4035582805282294,
+      "hi": -0.06250145618514096,
+      "sign": "NEG"
+     },
+     "outer": {
+      "lo": -11.128230854311033,
+      "hi": -9.879486936696361,
+      "sign": "NEG"
+     }
+    }
+   },
+   {
+    "field": 4.0,
+    "branch": "ascending",
+    "e0": "up-04-0",
+    "e1": "up-04-1",
+    "wait0": 0.0,
+    "wait1": 1.75,
+    "dt": 1.75,
+    "zones": {
+     "inner": {
+      "lo": 1.663224082521617,
+      "hi": 2.850787948646734,
+      "sign": "POS"
+     },
+     "outer": {
+      "lo": -8.608994924403998,
+      "hi": -7.375647061100505,
+      "sign": "NEG"
+     }
+    }
+   },
+   {
+    "field": -3.0,
+    "branch": "descending",
+    "e0": "dn-03-0",
+    "e1": "dn-03-1",
+    "wait0": 0.0,
+    "wait1": 1.75,
+    "dt": 1.75,
+    "zones": {
+     "inner": {
+      "lo": 0.06642555096558926,
+      "hi": 1.407415170906087,
+      "sign": "POS"
+     },
+     "outer": {
+      "lo": 9.85859241067114,
+      "hi": 11.106114396452487,
+      "sign": "POS"
+     }
+    }
+   },
+   {
+    "field": -4.0,
+    "branch": "descending",
+    "e0": "dn-04-0",
+    "e1": "dn-04-1",
+    "wait0": 0.0,
+    "wait1": 1.75,
+    "dt": 1.75,
+    "zones": {
+     "inner": {
+      "lo": -2.8755958504014587,
+      "hi": -1.6546749778808256,
+      "sign": "NEG"
+     },
+     "outer": {
+      "lo": 7.3588411537152325,
+      "hi": 8.601897978974087,
+      "sign": "POS"
+     }
+    }
+   }
+  ],
+  "single_envelopes": [
+   {
+    "id": "up-start",
+    "field": -16.0,
+    "branch": "ascending",
+    "wait": 6.0,
+    "zones": {
+     "inner": {
+      "lo": -17.904907321752404,
+      "hi": -14.101416947404061,
+      "sign": "NEG"
+     },
+     "outer": {
+      "lo": -16.937544706002598,
+      "hi": -13.087055813589922,
+      "sign": "NEG"
+     }
+    }
+   },
+   {
+    "id": "up-06-0",
+    "field": 6.0,
+    "branch": "ascending",
+    "wait": 5.0,
+    "zones": {
+     "inner": {
+      "lo": 4.639866911170939,
+      "hi": 10.581024498269059,
+      "sign": "POS"
+     },
+     "outer": {
+      "lo": -6.480799861023156,
+      "hi": -0.49298969903153766,
+      "sign": "NEG"
+     }
+    }
+   },
+   {
+    "id": "up-09-0",
+    "field": 9.0,
+    "branch": "ascending",
+    "wait": 5.5,
+    "zones": {
+     "inner": {
+      "lo": 13.170633348942504,
+      "hi": 17.912823151852432,
+      "sign": "POS"
+     },
+     "outer": {
+      "lo": 1.651554930780124,
+      "hi": 6.43993458016087,
+      "sign": "POS"
+     }
+    }
+   },
+   {
+    "id": "up-end",
+    "field": 16.0,
+    "branch": "ascending",
+    "wait": 0.0,
+    "zones": {
+     "inner": {
+      "lo": -16.224324490756302,
+      "hi": 48.199834181327795,
+      "sign": "UNRESOLVED"
+     },
+     "outer": {
+      "lo": -17.607692034078138,
+      "hi": 46.86286057199368,
+      "sign": "UNRESOLVED"
+     }
+    }
+   },
+   {
+    "id": "dn-start",
+    "field": 16.0,
+    "branch": "descending",
+    "wait": 6.0,
+    "zones": {
+     "inner": {
+      "lo": 14.098705402122496,
+      "hi": 17.90229307006072,
+      "sign": "POS"
+     },
+     "outer": {
+      "lo": 13.043019109823417,
+      "hi": 16.893014287918636,
+      "sign": "POS"
+     }
+    }
+   },
+   {
+    "id": "dn-06-0",
+    "field": -6.0,
+    "branch": "descending",
+    "wait": 5.0,
+    "zones": {
+     "inner": {
+      "lo": -10.541811289303789,
+      "hi": -4.600707489771846,
+      "sign": "NEG"
+     },
+     "outer": {
+      "lo": 0.49924546878855125,
+      "hi": 6.486950668070699,
+      "sign": "POS"
+     }
+    }
+   },
+   {
+    "id": "dn-09-0",
+    "field": -9.0,
+    "branch": "descending",
+    "wait": 5.5,
+    "zones": {
+     "inner": {
+      "lo": -17.908895609959632,
+      "hi": -13.166802999234926,
+      "sign": "NEG"
+     },
+     "outer": {
+      "lo": -6.448255752446839,
+      "hi": -1.6597522395406377,
+      "sign": "NEG"
+     }
+    }
+   },
+   {
+    "id": "dn-end",
+    "field": -16.0,
+    "branch": "descending",
+    "wait": 6.0,
+    "zones": {
+     "inner": {
+      "lo": -17.885398248179133,
+      "hi": -14.081913633454727,
+      "sign": "NEG"
+     },
+     "outer": {
+      "lo": -16.56794029839325,
+      "hi": -12.717479168344653,
+      "sign": "NEG"
+     }
+    }
+   }
+  ]
+ }
+}

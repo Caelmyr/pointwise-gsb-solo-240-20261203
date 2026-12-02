@@ -1,0 +1,68 @@
+[
+ {
+  "file": "S31-film-calibration-run-24032e81acedb8eb459a27811ab7.zip",
+  "bytes": 486917,
+  "sha256": "c49fe695fd4ed213c3bb2e48cd6f6e3c97ff7ed59278a7f8e0b1e36c60e03a3f",
+  "run_id": "run-24032e81acedb8eb459a27811ab7"
+ },
+ {
+  "file": "S31-coercive-crossing-run-8c78f33eb4eb415f346d6c4ef22c.zip",
+  "bytes": 400589,
+  "sha256": "23399e13e9c9a30bbbdca9edb7357ed96c8f9728afa8229397d15d6e9c88e6cd",
+  "run_id": "run-8c78f33eb4eb415f346d6c4ef22c"
+ },
+ {
+  "file": "S31-zero-remanence-run-1291b713703bc7d52da258479861.zip",
+  "bytes": 401360,
+  "sha256": "c26e88bf8f5b2fc8d3eac26727b49c1a53be91cf2ef163ebc04bca8c58f14659",
+  "run_id": "run-1291b713703bc7d52da258479861"
+ },
+ {
+  "file": "S36-film-calibration-run-a7e080104b7c100a5e73e57b4daf.zip",
+  "bytes": 479988,
+  "sha256": "eda1f1b8fd43f112f5dc4611e38f9fe58906a4cf663cb4de48f4864d5aba1ed0",
+  "run_id": "run-a7e080104b7c100a5e73e57b4daf"
+ },
+ {
+  "file": "S36-coercive-crossing-run-24cfa916ec293f6a172aec2b51dc.zip",
+  "bytes": 393686,
+  "sha256": "074682733321e86d316380993e859491b92da5812817b095b2db156105c8600d",
+  "run_id": "run-24cfa916ec293f6a172aec2b51dc"
+ },
+ {
+  "file": "S36-zero-remanence-run-a01fed18feb2f2f7b21807780e93.zip",
+  "bytes": 394458,
+  "sha256": "1a3afede2cb6ae0c2fc6aa99b0ee1b74d3021dace7ce8068603153f6fd87d6d4",
+  "run_id": "run-a01fed18feb2f2f7b21807780e93"
+ },
+ {
+  "file": "S31+S36-repeat-run-993da5b7e647b87cecf2ef6c1a8f.zip",
+  "bytes": 788884,
+  "sha256": "d0ec1f3d9d872c69129e5a40f7ea67f826d5a3a65618dfb798ea699c97913a0d",
+  "run_id": "run-993da5b7e647b87cecf2ef6c1a8f"
+ },
+ {
+  "file": "S31-coercive-crossing-run-e0d5cc8b469b39207c44bf2428eb.zip",
+  "bytes": 400611,
+  "sha256": "7ca0dad6d346f3bc59cc0d2f174e03c1a62335842e94a27f3f5100ba12a8d6eb",
+  "run_id": "run-e0d5cc8b469b39207c44bf2428eb"
+ },
+ {
+  "file": "S31-coercive-crossing-run-21fed0f40d9107c100605275c468.zip",
+  "bytes": 400618,
+  "sha256": "803a91796c2dfea348835a3430fa4853fcd9fb6588ab0179b5504621ae80d097",
+  "run_id": "run-21fed0f40d9107c100605275c468"
+ },
+ {
+  "file": "S36-coercive-crossing-run-3b998fd263d9f4c1ee82383684a7.zip",
+  "bytes": 393730,
+  "sha256": "beab0546f98d6ba7d0c10e38f9a131fb4e18d2b35c93fb11811b3591beba67cf",
+  "run_id": "run-3b998fd263d9f4c1ee82383684a7"
+ },
+ {
+  "file": "S36-coercive-crossing-run-841335baaef45693db3dd237b26e.zip",
+  "bytes": 393726,
+  "sha256": "a88139474ac9c7978c4cea3ae5ee8fc424e054e5bcd5be7f713ccfd5986778f0",
+  "run_id": "run-841335baaef45693db3dd237b26e"
+ }
+]
