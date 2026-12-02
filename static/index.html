@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>FluxGarnet · Magnetic film laboratory</title>
+  <link rel="stylesheet" href="/assets/lab.css">
+  <script src="/assets/lab.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <a href="/" class="brand"><span class="mark" aria-hidden="true"></span><span>FluxGarnet<small>Magnetic film laboratory</small></span></a>
+  <nav aria-label="Workbench views" class="page-tabs">
+    <button type="button" data-view="experiment" aria-current="page">Experiment</button>
+    <button type="button" data-view="findings">Saved findings <span id="saved-count"></span></button>
+    <button type="button" data-view="files">Source exchange</button>
+  </nav>
+  <div class="toolset">
+    <label class="only-reader" for="teaching-scene">Teaching study</label>
+    <select id="teaching-scene"></select>
+    <button class="primary" type="button" id="load-study">Open teaching study</button>
+  </div>
+</header>
+<main>
+  <section class="labhead">
+    <div><p class="overline" id="case-origin">Workbench</p><h1 id="case-title">Inspect a magnetic field</h1></div>
+    <button id="case-import" type="button">Import native ZIP</button>
+  </section>
+  <p role="status" id="notice" hidden></p>
+  <section id="experiment-view" class="workbench">
+    <aside class="case card">
+      <div class="card-header"><h2>Case and originals</h2></div>
+      <div class="card-pad source-form">
+        <label for="case-select">Original study</label><select id="case-select"></select>
+        <label for="pair-select">Physical observation</label><select id="pair-select"></select>
+        <label for="frame-select">Analyzer or camera original</label><select id="frame-select"></select>
+        <dl id="source-details"></dl>
+        <a id="download-image" hidden>Download untouched PNG</a>
+        <a id="download-mask" hidden>Download independent support</a>
+        <a id="download-case" hidden>Download original case</a>
+      </div>
+    </aside>
+    <section class="stage card" aria-label="Detector image and derived field">
+      <div class="card-header stage-header">
+        <div><p class="overline" id="stage-origin">Native detector</p><h2 id="stage-title">Field image</h2></div>
+        <div class="field-tabs">
+          <button type="button" data-plane="original" aria-pressed="true">Original</button>
+          <button type="button" data-plane="support" aria-pressed="false">Support</button>
+          <button type="button" data-plane="result" aria-pressed="false" disabled>Field</button>
+        </div>
+      </div>
+      <div class="image-well">
+        <img id="stage-image" alt="Original detector image, independent support, or calculated magnetic field">
+      </div>
+      <div class="legend-band" id="preview-legend" hidden><span id="scale-min"></span><span class="gradient"></span><span id="scale-max"></span></div>
+      <div class="class-legend" id="class-legend" hidden></div>
+      <div class="stage-footer"><span id="stage-coordinate"></span><span id="stage-cursor"></span></div>
+      <div id="point-detail" class="point-detail" hidden></div>
+    </section>
+    <aside class="measurement card">
+      <div class="card-header"><h2>Measurement setup</h2></div>
+      <div class="card-pad settings">
+        <label for="operation-select">Operation</label><select id="operation-select"></select>
+        <p id="operation-help" class="muted"></p>
+        <div id="operation-fields"></div>
+        <details id="advanced">
+          <summary>Field and detector limits</summary>
+          <label for="advanced-json">Additional input in JSON</label>
+          <textarea id="advanced-json" rows="7" spellcheck="false"></textarea>
+        </details>
+        <div class="actions"><button id="measure" type="button" class="primary" disabled>Run measurement</button><button id="save" type="button" disabled>Save finding</button></div>
+      </div>
+    </aside>
+    <section class="card report main-report" id="current-report" hidden></section>
+  </section>
+  <section id="findings-view" class="stack" hidden>
+    <article class="card">
+      <div class="card-header"><h2>Saved findings</h2></div>
+      <div class="card-pad" id="saved-list"></div>
+    </article>
+    <article class="card report" id="saved-report" hidden></article>
+  </section>
+  <section id="files-view" class="stack" hidden>
+    <article class="card">
+      <div class="card-header"><h2>Original files</h2></div>
+      <div class="card-pad">
+        <div class="links" id="case-files"></div>
+        <form class="file-form" id="assemble-form">
+          <label>Source packet ZIP <input type="file" name="file" accept=".zip" required></label>
+          <button type="submit">Check the originals</button><button type="button" id="save-assembled" disabled>Keep assembled case</button>
+        </form>
+        <div id="source-verification"></div>
+      </div>
+    </article>
+    <article class="card">
+      <div class="card-header"><h2>Evidence archive</h2></div>
+      <div class="card-pad">
+        <form class="file-form" id="archive-form">
+          <label>Saved evidence ZIP <input type="file" name="file" accept=".zip" required></label>
+          <button type="submit">Verify evidence</button><button type="button" id="restore-archive" disabled>Recover finding</button>
+        </form>
+        <div id="archive-verification"></div>
+      </div>
+    </article>
+  </section>
+</main>
+<dialog id="upload-dialog">
+  <form id="upload-form">
+    <div class="card-header"><h2>Import a native microscope case</h2><button type="button" id="close-upload">Close</button></div>
+    <div class="card-pad">
+      <label>16-bit originals, independent masks and manifest <input type="file" name="file" accept=".zip" required></label>
+      <button type="submit" class="primary">Keep original files</button>
+    </div>
+  </form>
+</dialog>
+</body>
+</html>

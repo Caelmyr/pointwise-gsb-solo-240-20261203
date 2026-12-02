@@ -1,0 +1,17 @@
+name: fluxgarnet-243
+services:
+  workbench:
+    build: .
+    image: fluxgarnet:243
+    network_mode: bridge
+    init: true
+    ports:
+      - "127.0.0.1:${FLUXGARNET_HOST_PORT:-20643}:8080"
+    environment:
+      FLUXGARNET_DATA: /data
+      OPENBLAS_NUM_THREADS: '1'
+    volumes:
+      - film-library:/data
+volumes:
+  film-library:
+    name: ${FLUXGARNET_VOLUME:-fluxgarnet-243-data}
