@@ -14,8 +14,9 @@ const ui = {
 };
 const eventOperations = new Set([
   "acquisition-audit", "induction-map", "saturation-map", "flux-ledger", "polarity-regions",
-  "repeat", "native-pair-line", "native-field-line", "capture-source", "original-coverage"
+  "repeat", "meter-return", "native-pair-line", "native-field-line", "capture-source", "original-coverage"
 ]);
+const twoCaptureOperations = new Set(["repeat", "meter-return"]);
 const fieldHelp = {
   "acquisition-audit": "Read the native balanced intensity and phase alongside detector support and control exposures.",
   "film-calibration": "Build the signed response using the zero reference, known field standards and kept-aside standards.",
@@ -30,6 +31,8 @@ const fieldHelp = {
   "height-read": "Compare actual stand-off planes in a common grid. A spatial period can be supplied in mm.",
   "modulation-read": "Read the first and higher harmonics from the original exposure clock and known drive frequency.",
   "blank-witness": "Read independent zero-field reference pairs at the beginning and end of the run.",
+  "pickup-winding": "Build the realizable series-opposed two-lobe winding from bounded flux over fully supported post faces.",
+  "meter-return": "Calibrate the independent R27 terminal meter from its own references and compare its signed voltage with the adopted winding prediction.",
   "source-check": "Inspect native detector support and registered geometry. Choose an additional detector check."
 };
 
@@ -64,7 +67,8 @@ async function action(button, work) {
 function buttonState() {
   const operation = byId("operation-select").value;
   const second = byId("repeat-capture");
-  byId("measure").disabled = ui.busy || !ui.capture || (operation === "repeat" && !second?.value);
+  byId("measure").disabled = ui.busy || !ui.capture
+    || (twoCaptureOperations.has(operation) && !second?.value);
   byId("save").disabled = ui.busy || !ui.run || ui.run.status === "saved";
   byId("save-assembled").disabled = !ui.sourceChecked;
   byId("restore-archive").disabled = !ui.archiveChecked;
@@ -185,19 +189,24 @@ function operationFields() {
     return choice;
   }
 
-  if (operation === "repeat") {
+  if (twoCaptureOperations.has(operation)) {
     const matching = ui.catalog.captures.filter(row => row.id !== capture.id && row.specimen_id === capture.specimen_id);
-    const teaching = matching.find(row => row.revision === "repeat")?.id;
-    const repeat = select("repeat-capture", "Independent return study", captureOptions(matching),
-      previousRepeat || teaching, "Choose a return study");
-    const events = select("repeat-event", "Return observation", [], "", "Choose a return study");
-    const assignReturn = () => {
-      const later = matching.find(row => row.id === repeat.value);
-      labeledOptions(events, later?.optical_pairs || [], defaultEvent(later, operation)?.id, later ? "" : "Choose a return study");
-      buttonState();
-    };
-    repeat.addEventListener("change", assignReturn);
-    assignReturn();
+    const preferred = operation === "meter-return"
+      ? matching.find(row => row.revision === "r27")?.id
+      : matching.find(row => row.revision === "repeat")?.id;
+    const label = operation === "meter-return" ? "Independent R27 return with terminal meter" : "Independent return study";
+    const repeat = select("repeat-capture", label, captureOptions(matching),
+      previousRepeat || preferred, "Choose a return study");
+    if (operation === "repeat") {
+      const events = select("repeat-event", "Return observation", [], "", "Choose a return study");
+      const assignReturn = () => {
+        const later = matching.find(row => row.id === repeat.value);
+        labeledOptions(events, later?.optical_pairs || [], defaultEvent(later, operation)?.id, later ? "" : "Choose a return study");
+        buttonState();
+      };
+      repeat.addEventListener("change", assignReturn);
+      assignReturn();
+    }
   }
   if (operation === "polarity-regions") {
     const sample = ui.event;
@@ -443,6 +452,12 @@ function renderReport(run, host, savedView) {
   links.append(downloadLink("Measurement CSV", root + "/report.csv"),
     downloadLink("Calculation receipt", root + "/receipt.json"),
     downloadLink("Numerical results ZIP", root + "/analysis.zip"));
+  if (run.result.operation === "pickup-winding" || run.result.operation === "meter-return") {
+    const windingLink = create("a", "Planar winding drawing (SVG)");
+    windingLink.href = root + "/winding.svg";
+    windingLink.target = "_blank";
+    links.append(windingLink);
+  }
   if (run.status === "saved") links.append(downloadLink("Saved evidence ZIP", root + "/evidence.zip"));
   if (layers.length) {
     const label = create("label", "Result layer");

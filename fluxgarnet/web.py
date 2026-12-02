@@ -94,7 +94,7 @@ def _select_inputs(library, document, operation, options):
     chosen = _capture_id(document.get("capture_id"))
     ids = (chosen,)
     secondary = None
-    if operation == "repeat":
+    if operation in {"repeat", "meter-return"}:
         secondary = _capture_id(document.get("repeat_capture_id"))
         ids += (secondary,)
     known = library.known_preview(operation,ids,options)
@@ -270,6 +270,18 @@ def create_app(data_path=None):
         source = analysis.layer(layer)
         pixels = display.paint(source,_arg_float("low"),_arg_float("high"),request.args.get("palette"))
         return _image(display.png_image(pixels))
+
+    @app.get("/api/results/<identity>/winding.svg")
+    def render_winding(identity):
+        metadata,analysis,_ = library.result(_result_id(identity))
+        if analysis.operation not in {"pickup-winding","meter-return"}:
+            raise InputError("The winding drawing belongs to a pickup-coil result.")
+        _,capture,_ = library.capture(metadata["capture_id"])
+        from .winding_drawing import render_winding_svg
+        winding = analysis.summary if analysis.operation == "pickup-winding" else analysis.summary["winding"]
+        meter = analysis.summary.get("meter_return") if analysis.operation == "meter-return" else None
+        payload = render_winding_svg(winding,capture,meter=meter)
+        return Response(payload,mimetype="image/svg+xml",headers={"Cache-Control":"no-store"})
 
     @app.get("/api/results/<identity>/point")
     def inspect_result(identity):

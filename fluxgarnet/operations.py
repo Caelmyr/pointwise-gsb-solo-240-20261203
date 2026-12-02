@@ -1,6 +1,6 @@
 """Connect the ordinary magnetic measurement operations to their bound native cases."""
 
-from . import controls, cycles, diagnostics, domains, film, magnetic, observations, polarization, repeat, source_checks
+from . import controls, cycles, diagnostics, domains, film, magnetic, observations, pickup, polarization, repeat, source_checks
 from .layers import Analysis
 from .native import InputError, object_value
 
@@ -18,6 +18,8 @@ OPERATIONS={
     "field-loop":{"title":"Ascending and descending field loop","group":"Cycle","requirement":"one","core":True},
     "coercive-crossing":{"title":"Local zero-crossing and separation","group":"Cycle","requirement":"one","core":True},
     "zero-remanence":{"title":"Zero applied field and branch history","group":"Cycle","requirement":"one","core":True},
+    "pickup-winding":{"title":"Series-opposed pickup winding","group":"Pickup coil","requirement":"one","core":True},
+    "meter-return":{"title":"Independent terminal-meter return check","group":"Pickup coil","requirement":"two","core":True},
     "repeat":{"title":"Independent same-condition field return","group":"Verify","requirement":"two","core":True},
     "native-pair-line":{"title":"Original analyzer transect","group":"Sources","requirement":"one","core":False},
     "native-field-line":{"title":"Native induction cross-section","group":"Sources","requirement":"one","core":False},
@@ -59,6 +61,7 @@ DISPATCH={
     "height-read":diagnostics.height_compare,
     "modulation-read":diagnostics.modulation_result,
     "blank-witness":controls.blank_stability,
+    "pickup-winding":pickup.pickup_result,
     "capture-source":detector_source,
     "original-coverage":common_originals,
     "source-check":source_checks.inspect_source,
@@ -75,6 +78,16 @@ def measure(operation,capture,options,repeat_capture=None):
             raise InputError("Choose a separate return archive for independent verification.")
         inputs.append(repeat_capture.input_hash)
         layers,summary=repeat.repeat_result(capture,chosen,repeat_capture)
+    elif operation=="meter-return":
+        if repeat_capture is None:
+            raise InputError("Choose the independent R27 return archive with the terminal meter.")
+        inputs.append(repeat_capture.input_hash)
+        layers,winding=pickup.pickup_result(capture,chosen)
+        meter_layers,meter_summary=pickup.meter_return(capture,repeat_capture,chosen,winding)
+        layers=(*layers,*meter_layers)
+        summary={"winding":winding,"meter_return":meter_summary,
+                 "title":meter_summary["title"],"decision":meter_summary["decision"],
+                 "notes":meter_summary["notes"]}
     else:
         layers,summary=DISPATCH[operation](capture,chosen)
     recipe={"operation":operation,"parameters":chosen,"input_sha256":inputs}
